@@ -1,0 +1,11 @@
+name: GitHub Action Demo
+
+on: push
+
+jobs:
+  nameofjob:
+    - name: alternate
+     run-on: macos-13
+     Steps: 
+    
+  
